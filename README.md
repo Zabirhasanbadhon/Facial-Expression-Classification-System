@@ -58,7 +58,7 @@ The system uses a Convolutional Neural Network trained on FER-2013 facial images
 
 ### Training Pipeline
 
-```text
+
         ┌────────────────────────┐
         │ Download FER-2013       │
         │ Dataset from Kaggle     │
