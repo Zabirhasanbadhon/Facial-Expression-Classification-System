@@ -18,6 +18,7 @@
 A premium, dark-themed Windows desktop application that analyzes facial expressions in video files using Haar Cascade face detection and a genuinely trained Convolutional Neural Network (CNN) on the FER-2013 dataset.
 
 </div>
+
 ---
 
 ## 📌 Overview
